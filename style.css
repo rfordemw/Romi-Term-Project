@@ -65,3 +65,20 @@ pre { overflow-x: auto; margin-bottom: 0; padding: 18px; background: #28212a; co
 .source .closing-credit { margin-bottom: 0; }
 footer { background: var(--pale); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; padding: 20px 5%; font: bold .58rem Arial, sans-serif; }
 @media (max-width: 700px) { .navigation { align-items: flex-start; flex-direction: column; } .hero { grid-template-columns: 1fr; } .hero-copy { min-height: 170px; } .robot-wrap { height: 260px; } .control-steps { grid-template-columns: 1fr 1fr; } .fsm-pair { grid-template-columns: 1fr; } .diagram-card { padding: 15px; } .official { aspect-ratio: 16 / 9; } }
+
+/* Framing and spacing matched to the supplied website mockup. */
+body { max-width: 1100px; margin: 0 auto; box-shadow: 0 0 0 1px #f5eff3; }
+html { background-color: white; background-image: radial-gradient(#f1edf1 1.5px, transparent 1.5px); background-size: 18px 18px; }
+.hero { min-height: 460px; }
+.project { padding-top: 18px; padding-bottom: 26px; }
+.roadmap { width: min(88%, 860px); padding: 16px; background: #f5a9dc; }
+.roadmap figcaption { color: #382336; }
+.theory { min-height: 740px; padding-left: 7%; padding-right: 7%; }
+.theory-space { height: 370px; padding-top: 150px; }
+.theory-lower-rule { height: 2px; background: #50434c; }
+.diagrams { padding-top: 30px; }
+.diagram-card { max-width: 1000px; }
+.diagram-card:first-of-type img { width: min(88%, 820px); }
+.fsm-pair { grid-template-columns: 1.35fr 1fr; }
+.videos .official { aspect-ratio: 16 / 7; }
+@media (max-width: 700px) { .hero { min-height: 0; } .theory { min-height: 510px; } .theory-space { height: 210px; padding-top: 95px; } .fsm-pair { grid-template-columns: 1fr; } .videos .official { aspect-ratio: 16 / 9; } }
