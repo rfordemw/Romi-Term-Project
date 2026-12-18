@@ -96,3 +96,26 @@ body { max-width: none; margin: 0; box-shadow: none; }
   transform: translate(2%, 4%) scale(1.45);
   transform-origin: center;
 }
+
+/* Control methods, following the updated presentation layout. */
+.theory { min-height: 0; }
+.theory-heading { border-top: 2px solid #51434d; padding-top: 7px; margin: 22px 0 8px; text-transform: uppercase; font: bold .85rem Arial, sans-serif; }
+.methods-heading { margin-top: 42px; }
+.methods-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 25px 0 38px; }
+.method { padding: 22px; color: #fff; background: #a67c96; }
+.method h3 { font-size: 1.25rem; margin: 5px 0 13px; }
+.method p { font-size: .95rem; }
+.method-label { text-transform: uppercase; font: bold .6rem Arial, sans-serif; }
+.heading-method { background: #d591bd; }
+.turn-method { background: #e5dfe3; color: #403640; }
+.distance-method { background: #bd70a1; }
+.yaw-method { background: #b39aab; }
+.wheel-method { background: #eac2dc; color: #403640; }
+.equation { text-align: center; font-size: 1.1rem; font-weight: bold; line-height: 1.8; margin: 22px 0; overflow-wrap: anywhere; }
+.method img { width: 100%; margin: 15px auto 0; }
+.safety-card { background: #cb218e; color: white; padding: 24px; }
+.safety-card img { width: min(90%, 720px); margin: 20px auto 0; }
+.trial-grid { max-width: none; gap: 6%; }
+.trial-grid figure { margin: 0; }
+.trial-grid video { width: 100%; max-height: 420px; background: #c9d7dd; display: block; }
+@media (max-width: 700px) { .theory { min-height: 0; } .methods-grid { grid-template-columns: 1fr; } .trial-grid { grid-template-columns: 1fr; gap: 24px; } }
