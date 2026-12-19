@@ -3,7 +3,7 @@
 
 Files for the Romi robot term project for ME 4305 at Cal Poly SLO by Mecha17 Raegan Fordemwalt. The robot uses a line-sensor array, wheel encoders, an IMU, and a bump sensor to navigate a multi-stage track.
 
-**Custom MicroPython firmware:** (Flash and download this before use)
+**Custom MicroPython firmware:** (Download and flash this before use)
 https://github.com/charlierefvem/micropython/actions/runs/40020796366#artifacts
 
 **File List:**
