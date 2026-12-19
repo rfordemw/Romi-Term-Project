@@ -10,15 +10,15 @@ https://github.com/charlierefvem/micropython/actions/runs/40020796366#artifacts
 
 **File List:**
 
-main.py - Hardware setup, shared Cell values, task creation, and scheduler startup.
-taskuser.py - USB menu, task setup, printing.
-taskline.py - Line centroid calculation, bounded line steering, lane-change state machine, target-line detection, and safe stop behavior.
-taskmotor.py - Per-wheel closed-loop speed task and PI controller.
-motor.py - Motor-driver
-encoder.py - Encoder driver.
-bno055.py - BNO055 IMU driver.
-line_calibration.py - Validation, save, and load helpers for line-sensor calibration.
-imu_calibration.py - Validation, save, and load helpers for IMU calibration.
+- main.py - Hardware setup, shared Cell values, task creation, and scheduler startup.
+- taskuser.py - USB menu, task setup, printing.
+- taskline.py - Line centroid calculation, bounded line steering, target-line detection, IMU head following, game track state machine, and safe stop behavior.
+- taskmotor.py - Per-wheel closed-loop speed task and PI controller.
+- motor.py - Motor-driver
+- encoder.py - Encoder driver.
+- bno055.py - BNO055 IMU driver.
+- line_calibration.py - Validation, save, and load helpers for line-sensor calibration.
+- imu_calibration.py - Validation, save, and load helpers for IMU calibration.
 
 
 **Repository contents:**
