@@ -1,7 +1,7 @@
 **Romi Term Project — Mecha17**
 **Project website:** https://rfordemw.github.io/Romi-Term-Project/
 
-An autonomous Romi robot term project for ME 4305 at Cal Poly SLO. The robot uses a line-sensor array, wheel encoders, an IMU, and a bump sensor to navigate a multi-stage track.
+Files for the Romi robot term project for ME 4305 at Cal Poly SLO by Mecha17 Raegan Fordemwalt. The robot uses a line-sensor array, wheel encoders, an IMU, and a bump sensor to navigate a multi-stage track.
 
 **Custom MicroPython firmware:**
 
