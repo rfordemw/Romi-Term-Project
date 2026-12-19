@@ -119,3 +119,7 @@ body { max-width: none; margin: 0; box-shadow: none; }
 .trial-grid figure { margin: 0; }
 .trial-grid video { width: 100%; max-height: 420px; background: #c9d7dd; display: block; }
 @media (max-width: 700px) { .theory { min-height: 0; } .methods-grid { grid-template-columns: 1fr; } .trial-grid { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Official demonstration video */
+.official-run { margin: 0; }
+.official-run video { display: block; width: 100%; max-height: 720px; background: #c9d7dd; }
