@@ -29,39 +29,39 @@ imu_calibration.py - Validation, save, and load helpers for IMU calibration.
 Project firmware files and supporting modules — see their locations in this repository.
 
 **Firmware setup:**
-Microcontroller: ST NUCLEO-L476RG
-IMU: BNO055, connected to I2C2
-Bump sensors: Pololu item 3674
-Line sensor: QTR-HD-13RC, Pololu item 4113
-Drive: Romi chassis, motor driver, two motors, and wheel encoder
+- Microcontroller: ST NUCLEO-L476RG
+- IMU: BNO055, connected to I2C2
+- Bump sensors: Pololu item 3674
+- Line sensor: QTR-HD-13RC, Pololu item 4113
+- Drive: Romi chassis, motor driver, two motors, and wheel encoder
 
 **Pinout map**
 
 The following pin assignments are defined in main.py. Verify these assignments before moving the checkpoint to another Romi.
 
-Right Motor PWM: PA8, Timer 1 Channel 1
-Right Motor Direction: PC8
-Right Motor Enable: PC9
-Left Motor PWM: PA9, Timer 1 Channel 2
-Right Wheel Encoder: PB4, PB5, Timer 3, Sign -1
-Left Wheel Encoder: PB6, PB7, Timer 4, Sign +1
-Line Sensor 1: PA0
-Line Sensor 2: PA1
-Line Sensor 3: PA4
-Line Sensor 4: PB0
-Line Sensor 5: PC1
-Line Sensor 6: PC0
-Line Sensor 7: PC2
-Line Sensor 8: PC3
-Line Sensor 9: PA6
-Line Sensor 10: PA7
-Line Sensor 11: PC4
-Line Sensor 12: PB1
-Line Sensor 13: PC5
-Odd Line-Sensor Enable: PB14
-Even Line-Sensor Enable: PB13
-BNO055 IMU I2C Bus: I2C2
-BNO055 SCL: PB10
+- Right Motor PWM: PA8, Timer 1 Channel 1
+- Right Motor Direction: PC8
+- Right Motor Enable: PC9
+- Left Motor PWM: PA9, Timer 1 Channel 2
+- Right Wheel Encoder: PB4, PB5, Timer 3, Sign -1
+- Left Wheel Encoder: PB6, PB7, Timer 4, Sign +1
+- Line Sensor 1: PA0
+- Line Sensor 2: PA1
+- Line Sensor 3: PA4
+- Line Sensor 4: PB0
+- Line Sensor 5: PC1
+- Line Sensor 6: PC0
+- Line Sensor 7: PC2
+- Line Sensor 8: PC3
+- Line Sensor 9: PA6
+- Line Sensor 10: PA7
+- Line Sensor 11: PC4
+- Line Sensor 12: PB1
+- Line Sensor 13: PC5
+- Odd Line-Sensor Enable: PB14
+- Even Line-Sensor Enable: PB13
+- BNO055 IMU I2C Bus: I2C2
+- BNO055 SCL: PB10
 BNO055 SDA: PB11
 BNO055 I2C Address: 0x28
 BNO055 Axis Map: 0x24
